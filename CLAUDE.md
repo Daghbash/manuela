@@ -37,3 +37,5 @@ Don't keep project facts anywhere else (auto memory is off for this project).
 - Commit in small steps using the message format in `docs/workflow.md`. Ask before `git push`.
 - Read `docs/decisions.md` before changing the hardware or firmware design.
 - Never write WiFi passwords or API keys into code files; they go in `secrets.h`, which git ignores.
+
+@docs/knowledge.md
