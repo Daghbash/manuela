@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "manuela")(type "KiCad")(uri "${KIPRJMOD}/manuela.kicad_sym")(options "")(descr "Manuela project symbols (+VBAT)"))
+)

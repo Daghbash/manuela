@@ -1,0 +1,102 @@
+{
+ "C2": {
+  "uuid": "0b249b1c-847d-4e40-8097-36a9c6d3725e",
+  "fp": "PCM_fab:C_1206",
+  "value": "100nF"
+ },
+ "D1": {
+  "uuid": "0fd9f6f2-38a3-4e9e-85cd-2221b2c35ff7",
+  "fp": "Diode_SMD:D_SMA",
+  "value": "SS34"
+ },
+ "C9": {
+  "uuid": "11ffc1ae-5548-4d72-ba4b-ccf964f8d192",
+  "fp": "PCM_fab:C_1206",
+  "value": "10\u00b5F"
+ },
+ "C4": {
+  "uuid": "29852320-f339-4a32-b1b9-513be20c0487",
+  "fp": "PCM_fab:C_1206",
+  "value": "100nF"
+ },
+ "U1": {
+  "uuid": "37051e93-63b3-4329-aeb8-dc6f64a30d09",
+  "fp": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+  "value": "LM2940-5.0"
+ },
+ "U2": {
+  "uuid": "3c65670f-9d1c-4570-bfad-d71548a95f1e",
+  "fp": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+  "value": "LM2940-5.0"
+ },
+ "R1": {
+  "uuid": "68a0dad1-c689-4f8d-a027-8d54378de6dd",
+  "fp": "PCM_fab:R_1206",
+  "value": "330\u03a9"
+ },
+ "J3": {
+  "uuid": "73daf8d7-dc64-417e-80ef-f23ac227ccd6",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "value": "SG90 servo"
+ },
+ "J1": {
+  "uuid": "77c9d3f5-6b10-4264-b9a0-5a0c2665c36b",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "From body J7 (battery)"
+ },
+ "J2": {
+  "uuid": "84e52483-9fb4-4226-ad8b-34dba3f0cd2f",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "value": "To body J8 (UART)"
+ },
+ "C8": {
+  "uuid": "9f74481b-f040-40e5-9298-308d40fb604f",
+  "fp": "PCM_fab:C_1206",
+  "value": "100nF"
+ },
+ "C3": {
+  "uuid": "b5151f72-3ca1-4994-bdde-25acd141157f",
+  "fp": "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm",
+  "value": "100\u00b5F 10V"
+ },
+ "J6": {
+  "uuid": "bc888531-5af2-4f8a-b40f-1492de432a1b",
+  "fp": "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical",
+  "value": "MAX98357A module"
+ },
+ "M1": {
+  "uuid": "c8289f84-b816-4628-ae70-ec266556a096",
+  "fp": "PCM_fab:SeeedStudio_XIAO_ESP32S3",
+  "value": "Module_XIAO-ESP32S3"
+ },
+ "C7": {
+  "uuid": "cc7220c0-4788-4911-ba1f-c5752b8608ea",
+  "fp": "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm",
+  "value": "100\u00b5F 10V"
+ },
+ "C5": {
+  "uuid": "d4192b36-8757-4163-ae98-97e1fe227665",
+  "fp": "PCM_fab:C_1206",
+  "value": "10\u00b5F 25V"
+ },
+ "C10": {
+  "uuid": "f23ebc74-ec64-4c2c-b506-197271ac9102",
+  "fp": "PCM_fab:C_1206",
+  "value": "100nF"
+ },
+ "C6": {
+  "uuid": "f5811b29-d160-44bb-bfe5-c02000c14d7b",
+  "fp": "PCM_fab:C_1206",
+  "value": "100nF"
+ },
+ "C1": {
+  "uuid": "f8a51574-ccbd-4608-9366-388252140f4c",
+  "fp": "PCM_fab:C_1206",
+  "value": "10\u00b5F 25V"
+ },
+ "R2": {
+  "uuid": "fb3d206f-5c7e-43e7-b5b7-01ea51cd0c3a",
+  "fp": "PCM_fab:R_1206",
+  "value": "330\u03a9"
+ }
+}

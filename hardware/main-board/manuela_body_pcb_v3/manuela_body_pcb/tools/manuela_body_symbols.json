@@ -1,0 +1,302 @@
+{
+ "J1": {
+  "uuid": "c4158428-ecf1-4cb0-ac66-0cf3afae21f2",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "Battery 2S + BMS"
+ },
+ "SW1": {
+  "uuid": "ca72889e-ed8d-4abf-8b1e-4580146c28a2",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "Power switch (off-board)"
+ },
+ "C1": {
+  "uuid": "aa799e15-0e52-4659-ba5a-dcb728a86a91",
+  "fp": "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm",
+  "value": "100\u00b5F 25V"
+ },
+ "C2": {
+  "uuid": "b730fe6f-6f81-4152-acea-c156e9dea6ea",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "C3": {
+  "uuid": "8bac3fdc-e00d-4339-af88-e5333d28e430",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F 25V"
+ },
+ "U1": {
+  "uuid": "197879fc-028d-4d09-979e-01f67bd7cea2",
+  "fp": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+  "value": "LM2940-5.0"
+ },
+ "C4": {
+  "uuid": "983301c8-05c1-410b-9e46-a808df60c7be",
+  "fp": "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm",
+  "value": "100\u00b5F 10V"
+ },
+ "C5": {
+  "uuid": "410c95f8-bb65-45ff-a169-e62551f23626",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "R1": {
+  "uuid": "40beb1b2-f992-4fe6-8f22-93703eae473d",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "D2": {
+  "uuid": "45aaca5f-eb07-4f3d-9570-b40c18a0053a",
+  "fp": "LED_SMD:LED_1206_3216Metric",
+  "value": "Power LED"
+ },
+ "D1": {
+  "uuid": "c05b9001-2c52-4310-8b8f-a6839d762a24",
+  "fp": "Diode_SMD:D_SMA",
+  "value": "SS34"
+ },
+ "C6": {
+  "uuid": "eed39c30-a92d-4692-99ab-5bd417746bc2",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F"
+ },
+ "C7": {
+  "uuid": "779f754f-e514-4e3c-8040-622060081ec4",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "R2": {
+  "uuid": "5faa048c-5ee6-4d12-a444-a5017960b8e2",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R3": {
+  "uuid": "70ac0832-df23-4add-9a77-70a4a8cc851b",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "22k"
+ },
+ "C8": {
+  "uuid": "5fe53185-3484-4fcf-bf7e-7d3a430a3a94",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "J9": {
+  "uuid": "76cd262f-e4b6-4482-9d93-9d0eddc5d1c1",
+  "fp": "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical",
+  "value": "C6 pins 1\u20139"
+ },
+ "J10": {
+  "uuid": "5f464d53-f1ac-454f-819a-45ce14904e89",
+  "fp": "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical",
+  "value": "C6 pins 10\u201318"
+ },
+ "R5": {
+  "uuid": "8082af5b-c3af-4301-a5c5-5fecf1576fa1",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "4.7k"
+ },
+ "R6": {
+  "uuid": "50d3edb7-4355-4e7b-8e66-45bd8bc05dd5",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "4.7k"
+ },
+ "J5": {
+  "uuid": "385b1ef4-aa6e-4736-ae16-84c2049ca113",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+  "value": "To line board J1"
+ },
+ "J7": {
+  "uuid": "dca92ae5-6e1e-42da-aa51-603d2c6d9036",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "To head J1 (battery)"
+ },
+ "J8": {
+  "uuid": "4ff88a24-01b8-4bb7-939e-5249356b7661",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "value": "To head J2 (UART)"
+ },
+ "R12": {
+  "uuid": "c30b5a08-a30b-4d04-8758-f662e98492cc",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "J4": {
+  "uuid": "efc13b57-96ed-4340-b444-47efe2e1a642",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+  "value": "RC522"
+ },
+ "R7": {
+  "uuid": "2607c4d0-08c2-446f-8a58-4d178b3eb81d",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "10k"
+ },
+ "R8": {
+  "uuid": "cdc5bdcc-684a-4cf1-be8c-7b241ba2f721",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "33\u03a9"
+ },
+ "R9": {
+  "uuid": "fc905e4e-a164-4c23-9cc1-6bf1b7cbf5a4",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "33\u03a9"
+ },
+ "R10": {
+  "uuid": "1925696f-a481-47d0-b92c-ead57be288d0",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "33\u03a9"
+ },
+ "R11": {
+  "uuid": "b26b7f1c-3cac-4316-b6b8-de113b6a3491",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "10k"
+ },
+ "C15": {
+  "uuid": "8f67ab1e-33fb-4f1a-8d98-4a2206f25e7e",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F"
+ },
+ "C16": {
+  "uuid": "d69d9d86-5d7d-4041-a787-33c9a2dae90c",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "R4": {
+  "uuid": "c247ac2a-2c9d-402f-94ff-e6647bf1ddfe",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "Q1": {
+  "uuid": "985b2fce-4163-4a55-901a-2b617e82d8b0",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS356AP"
+ },
+ "Q3": {
+  "uuid": "c3cfadb7-9a53-4ffb-910b-f3d524f8dcfd",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "Q2": {
+  "uuid": "5e0a143d-f746-405a-a4f0-56077b5380bf",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R13": {
+  "uuid": "af14184a-d3a3-42f1-8f04-286c90ef409c",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "Q4": {
+  "uuid": "51f66432-94a6-4309-9448-822b88910141",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS356AP"
+ },
+ "Q6": {
+  "uuid": "0b6a2a7b-05ac-4edd-96a2-4c4b8e334ec5",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "Q5": {
+  "uuid": "842fc0bd-ff86-4850-bc31-5d78db4715e7",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R14": {
+  "uuid": "efa71710-b525-4b13-bbd2-74a14affbe9e",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R15": {
+  "uuid": "d9efb457-b916-4f2a-a9c7-5e879b596349",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "C9": {
+  "uuid": "1685445e-15c8-4b2c-9eba-8933c47c03ad",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F 25V"
+ },
+ "C10": {
+  "uuid": "db7f0af9-b99e-4c0d-88ce-3f9ecb357b1d",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "C11": {
+  "uuid": "b14451db-5ba9-427b-814d-13de6ba35ea8",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "J2": {
+  "uuid": "7fe684ca-b1d4-4466-a6fd-a650d212324b",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "N20 motor left"
+ },
+ "R16": {
+  "uuid": "333706f7-2e38-4bcf-9e8c-54630a56d32b",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "Q7": {
+  "uuid": "cf87f98b-dd2c-4341-86eb-2e44028328a9",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS356AP"
+ },
+ "Q9": {
+  "uuid": "30c013ed-6b47-46be-bb6a-5feabc2ca34b",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "Q8": {
+  "uuid": "9fb8226f-7444-48af-84d2-642a0e122e18",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R17": {
+  "uuid": "79476d48-d3cc-4a40-811b-7315429d0be9",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "Q10": {
+  "uuid": "8704339f-884d-484d-9ad8-d6fd24a6e882",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS356AP"
+ },
+ "Q12": {
+  "uuid": "4e48f757-a72e-4bea-9658-2c053c6bcee8",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "Q11": {
+  "uuid": "996a29e1-ba06-4ae3-8cdd-416991e97b54",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R18": {
+  "uuid": "c593b0a8-b2e2-447d-a524-735399e33f58",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R19": {
+  "uuid": "4d0c4426-1fda-4283-803b-2fe693e79f48",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "C12": {
+  "uuid": "1d141db9-1655-4efe-8ff3-c3adf4c44ad2",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F 25V"
+ },
+ "C13": {
+  "uuid": "eede6f36-e022-4788-a559-f73c1040052a",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "C14": {
+  "uuid": "aa32c726-ede7-4c05-96d0-9241c9580468",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "J3": {
+  "uuid": "ad476478-0bdc-404b-9576-3c05f9eb746c",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "N20 motor right"
+ }
+}

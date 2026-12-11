@@ -1,0 +1,162 @@
+{
+ "J1": {
+  "uuid": "e7c4cba1-ed37-4264-8d82-05b299d1e659",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+  "value": "To body J5"
+ },
+ "C3": {
+  "uuid": "e06e879a-4277-40ee-a01b-bc50d7d7845b",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F"
+ },
+ "J2": {
+  "uuid": "70cd56f0-3cf5-4865-8cc4-f34f9f631d0f",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "value": "UPDI"
+ },
+ "J3": {
+  "uuid": "8996f4a6-d6c5-4388-a313-fe063d378248",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "Debug TX"
+ },
+ "U1": {
+  "uuid": "53e9730f-25b6-4855-83f9-93d0c576aa75",
+  "fp": "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm",
+  "value": "ATtiny3216-SF"
+ },
+ "C1": {
+  "uuid": "5ec467b0-e36b-40a9-bbcb-bd5bff06c25a",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "C2": {
+  "uuid": "793d9973-d55e-422e-8f5f-f45c5cf3a9ec",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "1\u00b5F"
+ },
+ "R1": {
+  "uuid": "7e6e22cb-d156-4c0f-96f7-f32c005e70a4",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "D1": {
+  "uuid": "2425bc25-c0ee-415f-86fa-f4874d5a7545",
+  "fp": "LED_SMD:LED_1206_3216Metric",
+  "value": "Status"
+ },
+ "J7": {
+  "uuid": "b89c96bd-6e04-49cb-8b19-bcf05db79eca",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+  "value": "BFD-1000"
+ },
+ "C6": {
+  "uuid": "d08bf02e-ee3b-4658-995e-ba91086d7237",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F"
+ },
+ "C7": {
+  "uuid": "624fab4d-6428-4809-86f6-d140d9deccc7",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "J4": {
+  "uuid": "1abcf065-cebd-41f8-af4c-8578ec88401c",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+  "value": "GP2D12"
+ },
+ "R2": {
+  "uuid": "bc76e42e-dd00-4810-af92-3cba8bd71c15",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "1k"
+ },
+ "C4": {
+  "uuid": "8ec16372-22f0-4c9a-95f8-648cd38fcda7",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "100nF"
+ },
+ "C5": {
+  "uuid": "35fa976c-c1dc-46b8-8794-6f70b0c05f87",
+  "fp": "Capacitor_SMD:C_1206_3216Metric",
+  "value": "10\u00b5F"
+ },
+ "J6": {
+  "uuid": "7bddbdf9-54b5-42ba-ae92-0ca33abe2f02",
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+  "value": "8 mm LEDs"
+ },
+ "R3": {
+  "uuid": "77c809bb-9d68-405a-8fad-81fdc5829371",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "Q1": {
+  "uuid": "5f790ca1-7ed7-47a0-ae40-acaf984951e2",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R8": {
+  "uuid": "578bcf40-7048-4bd4-b05b-c8f7e61888f0",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R4": {
+  "uuid": "be8ac4c3-6c34-498c-8615-8df1cce5522c",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "Q2": {
+  "uuid": "cf3b3fec-57d4-4864-acc8-f9072c3f5234",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R9": {
+  "uuid": "81264162-bbe5-41bd-baef-85e4ddcff848",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R5": {
+  "uuid": "424a5d98-1125-491d-b59d-5096bb206ee0",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "Q3": {
+  "uuid": "ec1a5e21-6384-4cd0-88a1-1e0e9cd58967",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R10": {
+  "uuid": "5ab0a445-81cc-40e4-8896-9832dee73f7a",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R6": {
+  "uuid": "4e6deda9-1fee-4a60-b686-106fc0144570",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "Q4": {
+  "uuid": "37610f50-9d08-4ec8-83d5-779a3ea4f7e9",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R11": {
+  "uuid": "14928768-bae5-4e01-b464-ca5d3d32df97",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ },
+ "R7": {
+  "uuid": "2359c57b-648c-487b-9fc4-475d23df26be",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "330\u03a9"
+ },
+ "Q5": {
+  "uuid": "bd13e99a-96da-4bf6-b741-9a2d6830a3a1",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "value": "NDS355AN"
+ },
+ "R12": {
+  "uuid": "efca69e8-396e-432f-8657-8d21878f8995",
+  "fp": "Resistor_SMD:R_1206_3216Metric",
+  "value": "100k"
+ }
+}
