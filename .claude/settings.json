@@ -1,0 +1,9 @@
+{
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "ask": [
+      "Edit(/hardware/**)",
+      "Bash(git push *)"
+    ]
+  }
+}

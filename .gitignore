@@ -1,0 +1,29 @@
+# --- KiCad: backups, caches, lock files, local window state ---
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
+
+# --- Arduino / PlatformIO build output ---
+build/
+.pio/
+
+# --- Secrets: WiFi passwords, API keys ---
+secrets.h
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Editors / OS ---
+.DS_Store
+*~
+
+# --- Claude Code: personal, not shared ---
+CLAUDE.local.md
+.claude/settings.local.json
